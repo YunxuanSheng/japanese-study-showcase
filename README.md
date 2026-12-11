@@ -6,7 +6,7 @@
 
 ## Screenshots and walkthrough
 
-[**View the guided visual demo →**](DEMO.md)
+[**View the guided visual demo →**](DEMO.md) · [Engineering design note](ENGINEERING.md)
 
 ![Product interface](assets/study-navigation.jpg)
 
