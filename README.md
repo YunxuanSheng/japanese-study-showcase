@@ -4,6 +4,17 @@
 
 [Open the learning service](https://www.admitigo.com/study) · [About the builder](https://github.com/YunxuanSheng)
 
+> **Documentation-only showcase:** the application code remains private. The live service requires sign-in. This page currently contains the project case study and architecture; product screenshots and a public walkthrough are not yet included.
+
+## At a glance
+
+| Area | Product focus |
+| --- | --- |
+| Vocabulary and grammar | Study and review views |
+| Reading | Japanese/Chinese companion views |
+| Mock practice | Timed paper navigation and review |
+| Progress | Separate personal learning records |
+
 ## Why I built it
 
 I am studying Japanese and have earned the JLPT N4 certificate. Japanese Study connects that personal learning goal with product development: bringing practice, review, and reading into one learning experience.
