@@ -4,7 +4,13 @@
 
 [Open the learning service](https://www.admitigo.com/study) · [About the builder](https://github.com/YunxuanSheng)
 
-> **Documentation-only showcase:** the application code remains private. The live service requires sign-in. This page currently contains the project case study and architecture; product screenshots and a public walkthrough are not yet included.
+## Screenshots and walkthrough
+
+[**View the guided visual demo →**](DEMO.md)
+
+![Product interface](assets/study-navigation.jpg)
+
+*Captured December 11, 2026. See the walkthrough for scope and context.*
 
 ## At a glance
 
@@ -60,7 +66,7 @@ The private repository contains isolated tests for learning flows, profile separ
 
 The live entry currently leads to Study authentication. This repository is a documentation-only showcase. Application source, learner records, question text, scans, audio, credentials, and deployment configuration are not published here. Third-party learning material is not offered under a source-code license.
 
-A walkthrough with synthetic learning content and an architecture discussion are planned; no private learner session is shared.
+The visual walkthrough shows the live practice entry and navigation. A separate answering demonstration with synthetic content remains future work.
 
 ## Contact
 
