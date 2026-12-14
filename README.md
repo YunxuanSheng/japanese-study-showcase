@@ -71,3 +71,7 @@ The visual walkthrough shows the live practice entry and navigation. A separate 
 ## Contact
 
 [Yunxuan Sheng on LinkedIn](https://www.linkedin.com/in/yunxuan-sheng-1aa119241) · [Email](mailto:yunxuansheng@outlook.com)
+
+---
+
+_Last reviewed: 2026-12-14._
